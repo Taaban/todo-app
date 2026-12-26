@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+.page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: #f4f6f8;
+    color: #1f2933;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    width: 100%;
+}
+
+.app-header,
+.app-section {
+    background-color: #ffffff;
+    border: 1px solid #dce3ea;
+    border-radius: 6px;
+}
+
+.app-header {
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+h1,
+.section-title,
+p {
+    margin-top: 0;
+}
+
+.app-main {
+    display: grid;
+    gap: 20px;
+}
+
+.app-section {
+    padding: 20px;
+}
+
+.task-form {
+    display: grid;
+    gap: 8px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #b9c4ce;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.button {
+    width: fit-content;
+    padding: 8px 12px;
+    border: 1px solid #4b5563;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #1f2933;
+    cursor: pointer;
+    font: inherit;
+}
+
+.button-primary {
+    margin-top: 8px;
+    border-color: #2563eb;
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.button:hover {
+    background-color: #e5e7eb;
+}
+
+.button-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.task-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.task-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 10px;
+    flex: 1 1 300px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.task-item:last-child {
+    border-bottom: 0;
+}
+
+.task-name,
+.task-detail,
+.task-actions {
+    grid-column: 2;
+}
+
+.priority {
+    width: fit-content;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.priority-low {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.priority-medium {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.priority-high {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.task-checkbox {
+    width: auto;
+    margin-top: 4px;
+    grid-row: 1 / 4;
+}
+
+.task-checkbox:checked + .task-name,
+.task-checkbox:checked ~ .task-detail {
+    text-decoration: line-through;
+    color: #6b7280;
+}
+
+.task-checkbox:checked ~ .task-detail.priority {
+    opacity: 0.65;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
