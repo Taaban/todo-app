@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Todo Application</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="CSS/styles.css">
+    </head>
+    <body class="page">
+        <header class="app-header">
+            <h1>Todo List App</h1>
+            <p>Manage your tasks in a professional way.</p>
+        </header>
+        <main class="app-main">
+            <section class="app-section task-form-section">
+                <h2 class="section-title">Add New Task</h2>
+                <form class="task-form">
+                    <label class="form-label" for="task-name">Task Name:</label>
+                    <input class="form-input" type="text" id="task-name" name="task-name">
+
+                    <label class="form-label" for="due-date">Due Date:</label>
+                    <input class="form-input" type="date" id="due-date" name="due-date">
+
+                    <label class="form-label" for="priority">Priority:</label>
+                    <select class="form-input" id="priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+
+                    <button class="button button-primary" type="submit">Add Task</button>
+                </form>
+            </section>
+            <section class="app-section filter-section">
+                <h2 class="section-title">Filter Tasks</h2>
+                <div class="filter-buttons">
+                    <button class="button" type="button">All</button>
+                    <button class="button" type="button">Active</button>
+                    <button class="button" type="button">Completed</button>
+                </div>
+            </section>
+            <section class="app-section task-list-section">
+                <h2 class="section-title">Task List</h2>
+                <ul class="task-list">
+                    <li class="task-item">
+                        <input class="task-checkbox" type="checkbox" id="task-1">
+                        <label class="task-name" for="task-1">Task 1</label>
+                        <span class="task-detail priority priority-high">Priority: High</span>
+                        <span class="task-detail">Due Date: 2024-06-30</span>
+                        <div class="task-actions">
+                            <button class="button" type="button">Edit</button>
+                            <button class="button" type="button">Delete</button>
+                        </div>
+                    </li>
+                    <li class="task-item">
+                        <input class="task-checkbox" type="checkbox" id="task-2">
+                        <label class="task-name" for="task-2">Task 2</label>
+                        <span class="task-detail priority priority-medium">Priority: Medium</span>
+                        <span class="task-detail">Due Date: 2024-07-15</span>
+                        <div class="task-actions">
+                            <button class="button" type="button">Edit</button>
+                            <button class="button" type="button">Delete</button>
+                        </div>
+                    </li>
+                    <li class="task-item">
+                        <input class="task-checkbox" type="checkbox" id="task-1">
+                        <label class="task-name" for="task-1">Task 1</label>
+                        <span class="task-detail priority priority-high">Priority: High</span>
+                        <span class="task-detail">Due Date: 2024-06-30</span>
+                        <div class="task-actions">
+                            <button class="button" type="button">Edit</button>
+                            <button class="button" type="button">Delete</button>
+                        </div>
+                    </li>
+                    <li class="task-item">
+                        <input class="task-checkbox" type="checkbox" id="task-1">
+                        <label class="task-name" for="task-1">Task 1</label>
+                        <span class="task-detail priority priority-high">Priority: High</span>
+                        <span class="task-detail">Due Date: 2024-06-30</span>
+                        <div class="task-actions">
+                            <button class="button" type="button">Edit</button>
+                            <button class="button" type="button">Delete</button>
+                        </div>
+                    </li>
+                    <li class="task-item">
+                        <input class="task-checkbox" type="checkbox" id="task-1">
+                        <label class="task-name" for="task-1">Task 1</label>
+                        <span class="task-detail priority priority-high">Priority: High</span>
+                        <span class="task-detail">Due Date: 2024-06-30</span>
+                        <div class="task-actions">
+                            <button class="button" type="button">Edit</button>
+                            <button class="button" type="button">Delete</button>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+        </main>
+    </body>
+</html>
